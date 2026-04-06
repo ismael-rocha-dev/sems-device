@@ -1,0 +1,23 @@
+# Compiled files
+*.bin
+*.elf
+*.hex
+
+# Arduino IDE
+*.ino.cpp
+*.firmware.bin
+*.firmware.elf
+*.firmware.hex
+.build/
+
+# PlatformIO
+.pio/
+.vscode/
+
+# Sensitive config (credentials)
+main/config.h
+
+# Other system files
+.DS_Store
+*.pyc
+__pycache__/
