@@ -1,28 +1,25 @@
-# ESP32 Equipment Monitoring
+# Monitoramento de Equipamentos com ESP32
 
-This project implements code for monitoring electrical equipment variables using an ESP32. It measures parameters such as vibration, temperature, current, and voltage in real time, and sends the data to a webserver via websockets. While the initial focus is on these variables, the system is designed to support monitoring of different variables as needed in the future.
+Este projeto monitora variáveis elétricas, como a corrente, utilizando o ESP32 e envia os dados a um servidor web via websockets. O sistema é flexível para novas variáveis no futuro.
 
-## Getting Started
+## Como começar
 
-1. **Install ESP32 Boards Support:**
-   - Open Arduino IDE.
-   - Go to `File > Preferences`.
-   - In "Additional Boards Manager URLs" add:
+1. **Instale o suporte à placa ESP32:**
+   - Abra o Arduino IDE
+   - Vá em `Arquivo > Preferências`
+   - No campo "URLs adicionais para Gerenciadores de Placas" adicione:
      `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
-   - Go to `Tools > Board > Boards Manager` and install the "esp32" package by Espressif Systems.
+   - Depois, vá em `Ferramentas > Placa > Gerenciador de Placas` e instale o pacote "esp32" da Espressif
 
-2. **Open This Project:**
-   - Open this folder (or just `main.ino`) as a sketch in the Arduino IDE.
-   - Ensure the sketch file is named `main.ino`.
+2. **Abra o projeto:**
+   - Abra esta pasta (ou apenas o arquivo `main.ino`) como sketch no Arduino IDE.
+   - Certifique-se de que o arquivo se chama exatamente `main.ino`
 
-3. **Select Your Board:**
-   - Go to `Tools > Board` and pick your ESP32 model.
+3. **Selecione a placa ESP32:**
+   - Vá em `Ferramentas > Placa` e escolha o modelo do seu ESP32
 
-4. **Upload & Run:**
-   - Click `Verify` to build, then `Upload` to flash your board.
-
-## Contents
-- `main.ino`: Minimal required setup and loop functions for Arduino projects.
+4. **Compile e envie para o ESP32:**
+   - Clique em `Verificar` para compilar e `Carregar` para gravar a placa
 
 ---
-This starter is meant to provide a base for new ESP32 Arduino projects. Add your own functionality inside setup() and loop()!
+Adicione suas funcionalidades no `setup()` e `loop()` no arquivo `main.ino` conforme necessário para o seu projeto.
